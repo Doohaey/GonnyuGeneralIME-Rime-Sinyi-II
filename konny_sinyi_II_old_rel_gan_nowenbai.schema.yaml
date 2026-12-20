@@ -1,7 +1,7 @@
 schema:
   schema_id: konny_sinyi_II_old_rel_gan_nowenbai
   name: sinyi
-  version: "1.3.6"
+  version: "1.3.11"
 translator:
   dictionary: gannyu_sinyi_old_rel
   prism: konny_sinyi_II_old_rel_gan_nowenbai
@@ -65,10 +65,12 @@ speller:
     - derive/^Gcek$/Ftsherh/
     - derive/^Gco$/Ftsho/
     - derive/^Gcoi$/Ftshoi/
+    - derive/^Gcok$/Ftshoh/
     - derive/^Gcok$/Ftshok/
     - derive/^Gcong$/Ftshong/
     - derive/^Gcuei$/Ftshueri/
     - derive/^Gcui$/Ftshui/
+    - derive/^Gcuk$/Ftshuh/
     - derive/^Gcun$/Ftshun/
     - derive/^Gcung$/Ftshung/
     - derive/^Gcuoi$/Ftshuoi/
@@ -98,6 +100,7 @@ speller:
     - derive/^Gdin$/Ftin/
     - derive/^Gdit$/Ftit/
     - derive/^Gdiêk$/Ftieh/
+    - derive/^Gdiên$/Ftien/
     - derive/^Gdiêu$/Ftieu/
     - derive/^Gdo$/Fto/
     - derive/^Gdoe$/Ftoe/
@@ -345,7 +348,6 @@ speller:
     - derive/^Gmun$/Fmun/
     - derive/^Gmung$/Fmung/
     - derive/^Gmuoi$/Fmuoi/
-    - derive/^Gmuok$/Fmuoh/
     - derive/^Gmuon$/Fmuon/
     - derive/^Gmuot$/Fmuot/
     - derive/^Gmê$/Fme/
@@ -368,7 +370,6 @@ speller:
     - derive/^Gngon$/Fngon/
     - derive/^Gngong$/Fngong/
     - derive/^Gngui$/Fngui/
-    - derive/^Gngê$/Fnge/
     - derive/^Gngêk$/Fngeh/
     - derive/^Gngên$/Fngen/
     - derive/^Gngêu$/Fngeu/
@@ -610,12 +611,11 @@ speller:
     - derive/^Gyok$/Fjoh/
     - derive/^Gyon$/Fjon/
     - derive/^Gyong$/Fjong/
-    - derive/^Gyot$/Fjot/
     - derive/^Gyu$/Fy/
-    - derive/^Gyuek$/Fjuerh/
+    - derive/^Gyuek$/Fyerh/
     - derive/^Gyun$/Fjun/
     - derive/^Gyung$/Fjung/
-    - derive/^Gyuok$/Fjuoh/
+    - derive/^Gyuok$/Fyoh/
     - derive/^Gyuon$/Fyon/
     - derive/^Gyuot$/Fyot/
     - derive/^Gyut$/Fyt/
@@ -644,7 +644,6 @@ speller:
     - derive/^Gzuon$/Ftsuon/
     - derive/^Gzêk$/Ftseh/
     - derive/^Gzên$/Ftsen/
-    - derive/^Gzêt$/Ftset/
     - derive/^Gzêu$/Ftseu/
     - derive/^Gzï$/Ftsii/
     - derive/^Gê$/Fe/
