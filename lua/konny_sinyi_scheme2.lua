@@ -375,7 +375,6 @@ return {
     ["niêu"] = "njeu",
     ["nyuon"] = "njyon",
     ["nyuot"] = "njyot",
-    ["nï"] = "njii",
     ["o"] = "o",
     ["oe"] = "oe",
     ["oen"] = "oen",
