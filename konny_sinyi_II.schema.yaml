@@ -2,7 +2,7 @@
 schema:
   schema_id: konny_sinyi_II
   name: 赣语－新余市（二式·组合式）
-  version: "1.4.1"
+  version: "1.4.3"
   dependencies:
     - konny_sinyi_II_nowenbai
     - konny_sinyi_II_gan
@@ -97,7 +97,6 @@ speller:
     - derive/^Gbiak$/Fpiah/
     - derive/^Gbiang$/Fpiang/
     - derive/^Gbiek$/Fpierh/
-    - derive/^Gbiet$/Fpiert/
     - derive/^Gbin$/Fpin/
     - derive/^Gbit$/Fpit/
     - derive/^Gbiê$/Fpie/
@@ -165,6 +164,7 @@ speller:
     - derive/^Gdiek$/Ftierh/
     - derive/^Gdin$/Ftin/
     - derive/^Gdit$/Ftit/
+    - derive/^Gdiu$/Ftiu/
     - derive/^Gdiêk$/Ftieh/
     - derive/^Gdiên$/Ftien/
     - derive/^Gdiêu$/Ftieu/
@@ -206,7 +206,6 @@ speller:
     - derive/^Gfuk$/Ffuh/
     - derive/^Gfun$/Ffun/
     - derive/^Gfung$/Ffung/
-    - derive/^Gfuon$/Ffuon/
     - derive/^Gfêk$/Ffeh/
     - derive/^Gfên$/Ffen/
     - derive/^Gfêu$/Ffeu/
@@ -474,7 +473,6 @@ speller:
     - derive/^Gpiaik$/Fphiaih/
     - derive/^Gpiak$/Fphiah/
     - derive/^Gpiang$/Fphiang/
-    - derive/^Gpiek$/Fphierh/
     - derive/^Gpiet$/Fphiert/
     - derive/^Gpin$/Fphin/
     - derive/^Gpit$/Fphit/
@@ -596,7 +594,6 @@ speller:
     - derive/^Gtit$/Fthit/
     - derive/^Gtiu$/Fthiu/
     - derive/^Gtiung$/Fthiung/
-    - derive/^Gtiêk$/Fthieh/
     - derive/^Gtiên$/Fthien/
     - derive/^Gtiêt$/Fthiet/
     - derive/^Gtiêu$/Fthieu/
@@ -674,7 +671,6 @@ speller:
     - derive/^Gyiuk$/Fjuh/
     - derive/^Gyo$/Fjo/
     - derive/^Gyok$/Fjoh/
-    - derive/^Gyon$/Fjon/
     - derive/^Gyong$/Fjong/
     - derive/^Gyu$/Fy/
     - derive/^Gyuek$/Fyerh/
