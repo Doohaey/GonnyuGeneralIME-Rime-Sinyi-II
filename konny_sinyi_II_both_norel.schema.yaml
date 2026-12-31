@@ -1,7 +1,7 @@
 schema:
   schema_id: konny_sinyi_II_both_norel
   name: sinyi
-  version: "1.4.3"
+  version: "1.4.5"
 translator:
   dictionary: gannyu_sinyi
   prism: konny_sinyi_II
@@ -53,9 +53,9 @@ translator:
     - "丢人玩应"
     - "丢人现眼"
     - "丢弃"
+    - "丢掉去"
     - "丢死人"
     - "丢脸"
-    - "个啊"
     - "个子高"
     - "个看看"
     - "个试试"
@@ -69,14 +69,10 @@ translator:
     - "乐趣"
     - "乐队"
     - "乞丐"
-    - "乾掉了"
-    - "乾的"
     - "亏本"
     - "交给"
     - "享受盛宴"
     - "亲嘴"
-    - "亲家公"
-    - "亲家母"
     - "人民"
     - "人蔘"
     - "什么"
@@ -130,6 +126,7 @@ translator:
     - "入夜"
     - "全是"
     - "全身上下"
+    - "公公"
     - "公猪"
     - "公鸡"
     - "公鸭"
@@ -177,7 +174,6 @@ translator:
     - "削减"
     - "削弱"
     - "前天"
-    - "前年"
     - "剥夺"
     - "剩菜"
     - "剩饭"
@@ -232,7 +228,6 @@ translator:
     - "合得来"
     - "合拢"
     - "后天"
-    - "后年"
     - "后来"
     - "后辈"
     - "吓得要死"
@@ -340,6 +335,7 @@ translator:
     - "妻子"
     - "姐妹"
     - "姨父"
+    - "婆婆"
     - "婴儿"
     - "婴孩"
     - "孙子"
@@ -404,7 +400,9 @@ translator:
     - "干净"
     - "干制蔬菜"
     - "干嘛"
+    - "干掉了"
     - "干柴"
+    - "干的"
     - "平平地"
     - "平顺"
     - "床上"
@@ -496,6 +494,7 @@ translator:
     - "把屎把尿"
     - "把玩"
     - "把玩什么"
+    - "抛弃"
     - "抠门"
     - "抢夺"
     - "报仇"
@@ -531,7 +530,6 @@ translator:
     - "摔了"
     - "摩托车"
     - "撑死"
-    - "撴哩"
     - "收拾东西"
     - "收纳整理"
     - "放学"
@@ -552,13 +550,10 @@ translator:
     - "日光灯"
     - "时候"
     - "明天"
-    - "明年"
-    - "明日"
     - "易容"
     - "星星"
     - "星期"
     - "昨天"
-    - "昨日"
     - "晚上"
     - "晚饭"
     - "晴天"
@@ -572,6 +567,7 @@ translator:
     - "有靠背的椅子"
     - "朋友"
     - "木材欲断声"
+    - "本子"
     - "朱颜"
     - "杀掉"
     - "杆子"
@@ -660,6 +656,7 @@ translator:
     - "活跃"
     - "洽谈"
     - "派烟"
+    - "流鼻涕"
     - "浑蛋"
     - "淡了"
     - "深夜"
@@ -686,6 +683,7 @@ translator:
     - "热了"
     - "热得要死"
     - "热死"
+    - "照顾"
     - "煮烂了"
     - "熄掉"
     - "熄灭了"
@@ -730,6 +728,8 @@ translator:
     - "瘸子"
     - "白天"
     - "白菜梗子"
+    - "的吗"
+    - "的啊"
     - "皮肤开裂"
     - "盒子"
     - "盘状物"
@@ -768,6 +768,7 @@ translator:
     - "知道"
     - "短了"
     - "短短的"
+    - "矮子"
     - "矮椅子"
     - "石头"
     - "硬塞"
@@ -775,6 +776,7 @@ translator:
     - "磨磨蹭蹭"
     - "磨蹭"
     - "礼数"
+    - "秃头"
     - "种地"
     - "种子"
     - "稳了"
@@ -835,6 +837,7 @@ translator:
     - "老头子"
     - "老婆子"
     - "老子"
+    - "老是"
     - "老表"
     - "而且"
     - "而今"
@@ -966,6 +969,7 @@ translator:
     - "这一"
     - "这一带"
     - "这下"
+    - "这下子"
     - "这个"
     - "这么"
     - "这么做"
@@ -1116,6 +1120,7 @@ translator:
     - "黄历"
     - "黄昏"
     - "鼻子"
+    - "鼻涕"
   user_dict: konny_sinyi_both_norel_II
   enable_user_dict: true
   enable_sentence: true
@@ -1176,8 +1181,8 @@ speller:
     - derive/^Gco$/Ftsho/
     - derive/^Gcoi$/Ftshoi/
     - derive/^Gcok$/Ftshoh/
-    - derive/^Gcok$/Ftshok/
     - derive/^Gcong$/Ftshong/
+    - derive/^Gcuan$/Ftshuan/
     - derive/^Gcuei$/Ftshueri/
     - derive/^Gcui$/Ftshui/
     - derive/^Gcuk$/Ftshuh/
@@ -1306,6 +1311,7 @@ speller:
     - derive/^Ghoei$/Fhoei/
     - derive/^Ghoek$/Fhoeh/
     - derive/^Ghoen$/Fhoen/
+    - derive/^Ghoet$/Fhoet/
     - derive/^Ghoi$/Fhoi/
     - derive/^Ghok$/Fhoh/
     - derive/^Ghon$/Fhon/
@@ -1322,12 +1328,10 @@ speller:
     - derive/^Gjiak$/Fciah/
     - derive/^Gjian$/Fcian/
     - derive/^Gjiang$/Fciang/
-    - derive/^Gjiat$/Fciat/
     - derive/^Gjiau$/Fciau/
     - derive/^Gjiek$/Fcierh/
     - derive/^Gjiet$/Fciert/
     - derive/^Gjin$/Fcin/
-    - derive/^Gjio$/Fcio/
     - derive/^Gjioi$/Fcioi/
     - derive/^Gjiok$/Fcioh/
     - derive/^Gjiong$/Fciong/
@@ -1342,7 +1346,6 @@ speller:
     - derive/^Gjiêt$/Fciet/
     - derive/^Gjiêu$/Fcieu/
     - derive/^Gjyu$/Fcy/
-    - derive/^Gjyuek$/Fcyerh/
     - derive/^Gjyuok$/Fcyoh/
     - derive/^Gjyuon$/Fcyon/
     - derive/^Gjyuot$/Fcyot/
@@ -1499,6 +1502,7 @@ speller:
     - derive/^Gniên$/Fnjen/
     - derive/^Gniêt$/Fnjet/
     - derive/^Gniêu$/Fnjeu/
+    - derive/^Gnyu$/Fnjy/
     - derive/^Gnyuon$/Fnjyon/
     - derive/^Gnyuot$/Fnjyot/
     - derive/^Go$/Fo/
@@ -1547,7 +1551,6 @@ speller:
     - derive/^Gqiak$/Fchiah/
     - derive/^Gqian$/Fchian/
     - derive/^Gqiang$/Fchiang/
-    - derive/^Gqiat$/Fchiat/
     - derive/^Gqiau$/Fchiau/
     - derive/^Gqiek$/Fchierh/
     - derive/^Gqiet$/Fchiert/
@@ -1595,6 +1598,7 @@ speller:
     - derive/^Gsiên$/Fsien/
     - derive/^Gsiêt$/Fsiet/
     - derive/^Gso$/Fso/
+    - derive/^Gsoe$/Fsoe/
     - derive/^Gsoei$/Fsoei/
     - derive/^Gsoi$/Fsoi/
     - derive/^Gsok$/Fsoh/
@@ -1638,7 +1642,6 @@ speller:
     - derive/^Gtiong$/Fthiong/
     - derive/^Gtit$/Fthit/
     - derive/^Gtiu$/Fthiu/
-    - derive/^Gtiung$/Fthiung/
     - derive/^Gtiên$/Fthien/
     - derive/^Gtiêt$/Fthiet/
     - derive/^Gtiêu$/Fthieu/
@@ -1647,7 +1650,6 @@ speller:
     - derive/^Gtoet$/Fthoet/
     - derive/^Gtoi$/Fthoi/
     - derive/^Gtok$/Fthoh/
-    - derive/^Gton$/Fthon/
     - derive/^Gtong$/Fthong/
     - derive/^Gtot$/Fthot/
     - derive/^Gtu$/Fthu/
@@ -1709,7 +1711,6 @@ speller:
     - derive/^Gyek$/Fjerh/
     - derive/^Gyet$/Fjert/
     - derive/^Gyi$/Fji/
-    - derive/^Gyik$/Fjih/
     - derive/^Gyin$/Fjin/
     - derive/^Gyit$/Fjit/
     - derive/^Gyiu$/Fju/

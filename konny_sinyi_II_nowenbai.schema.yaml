@@ -1,7 +1,7 @@
 schema:
   schema_id: konny_sinyi_II_nowenbai
   name: sinyi
-  version: "1.4.3"
+  version: "1.4.5"
 translator:
   dictionary: gannyu_sinyi
   prism: konny_sinyi_II_nowenbai
@@ -65,8 +65,8 @@ speller:
     - derive/^Gco$/Ftsho/
     - derive/^Gcoi$/Ftshoi/
     - derive/^Gcok$/Ftshoh/
-    - derive/^Gcok$/Ftshok/
     - derive/^Gcong$/Ftshong/
+    - derive/^Gcuan$/Ftshuan/
     - derive/^Gcuei$/Ftshueri/
     - derive/^Gcui$/Ftshui/
     - derive/^Gcuk$/Ftshuh/
@@ -195,6 +195,7 @@ speller:
     - derive/^Ghoei$/Fhoei/
     - derive/^Ghoek$/Fhoeh/
     - derive/^Ghoen$/Fhoen/
+    - derive/^Ghoet$/Fhoet/
     - derive/^Ghoi$/Fhoi/
     - derive/^Ghok$/Fhoh/
     - derive/^Ghon$/Fhon/
@@ -211,12 +212,10 @@ speller:
     - derive/^Gjiak$/Fciah/
     - derive/^Gjian$/Fcian/
     - derive/^Gjiang$/Fciang/
-    - derive/^Gjiat$/Fciat/
     - derive/^Gjiau$/Fciau/
     - derive/^Gjiek$/Fcierh/
     - derive/^Gjiet$/Fciert/
     - derive/^Gjin$/Fcin/
-    - derive/^Gjio$/Fcio/
     - derive/^Gjioi$/Fcioi/
     - derive/^Gjiok$/Fcioh/
     - derive/^Gjiong$/Fciong/
@@ -231,7 +230,6 @@ speller:
     - derive/^Gjiêt$/Fciet/
     - derive/^Gjiêu$/Fcieu/
     - derive/^Gjyu$/Fcy/
-    - derive/^Gjyuek$/Fcyerh/
     - derive/^Gjyuok$/Fcyoh/
     - derive/^Gjyuon$/Fcyon/
     - derive/^Gjyuot$/Fcyot/
@@ -388,6 +386,7 @@ speller:
     - derive/^Gniên$/Fnjen/
     - derive/^Gniêt$/Fnjet/
     - derive/^Gniêu$/Fnjeu/
+    - derive/^Gnyu$/Fnjy/
     - derive/^Gnyuon$/Fnjyon/
     - derive/^Gnyuot$/Fnjyot/
     - derive/^Go$/Fo/
@@ -436,7 +435,6 @@ speller:
     - derive/^Gqiak$/Fchiah/
     - derive/^Gqian$/Fchian/
     - derive/^Gqiang$/Fchiang/
-    - derive/^Gqiat$/Fchiat/
     - derive/^Gqiau$/Fchiau/
     - derive/^Gqiek$/Fchierh/
     - derive/^Gqiet$/Fchiert/
@@ -484,6 +482,7 @@ speller:
     - derive/^Gsiên$/Fsien/
     - derive/^Gsiêt$/Fsiet/
     - derive/^Gso$/Fso/
+    - derive/^Gsoe$/Fsoe/
     - derive/^Gsoei$/Fsoei/
     - derive/^Gsoi$/Fsoi/
     - derive/^Gsok$/Fsoh/
@@ -527,7 +526,6 @@ speller:
     - derive/^Gtiong$/Fthiong/
     - derive/^Gtit$/Fthit/
     - derive/^Gtiu$/Fthiu/
-    - derive/^Gtiung$/Fthiung/
     - derive/^Gtiên$/Fthien/
     - derive/^Gtiêt$/Fthiet/
     - derive/^Gtiêu$/Fthieu/
@@ -536,7 +534,6 @@ speller:
     - derive/^Gtoet$/Fthoet/
     - derive/^Gtoi$/Fthoi/
     - derive/^Gtok$/Fthoh/
-    - derive/^Gton$/Fthon/
     - derive/^Gtong$/Fthong/
     - derive/^Gtot$/Fthot/
     - derive/^Gtu$/Fthu/
@@ -598,7 +595,6 @@ speller:
     - derive/^Gyek$/Fjerh/
     - derive/^Gyet$/Fjert/
     - derive/^Gyi$/Fji/
-    - derive/^Gyik$/Fjih/
     - derive/^Gyin$/Fjin/
     - derive/^Gyit$/Fjit/
     - derive/^Gyiu$/Fju/
